@@ -994,10 +994,11 @@ TESTIMONIALS ↓
 .testimonial__rating {
     margin-right: 2px;
     margin-top: 4px;
-    color: #f6ad55;
 }
 
-
+.testimonial__rating i {
+     color: #f6ad55;
+}
 
 .testimonial__title {
     color: #4a5568;
@@ -1292,15 +1293,6 @@ footer {
 .footer__social--link svg {
     height: 16px;
     width: 16px;
-}
-
-svg[Attributes style] {
-    fill: currentcolor;
-}
-
-svg:not(:root) {
-    overflow-clip-margin: content-box;
-    overflow: hidden;
 }
 
 
