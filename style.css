@@ -297,9 +297,10 @@ header .row {
     border-radius: 500px;
     border: 2px solid #e5e7eb;
     padding: 20px 192px 20px 32px;
-    color: #243e63;
+    color: rgb(36, 62, 99);
     font-size: 16px;
     font-weight: 500;
+    position: absolute;
     top: 0;
     bottom: 0;
     z-index: 1;
@@ -318,7 +319,8 @@ header .row {
 
 .header__email--btn {
     z-index: 2;
-    margin: calc(100% - 16px);
+    margin: 8px;
+    height: calc(100% - 16px);
     border-radius: 500px;
     width: 160px;
     border: none;
@@ -419,7 +421,18 @@ FEATURES ↓
     display: flex;
     padding: 20px;
     border: 1px solid #e5e7eb;
-    background-repeat: 500px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.feature__img--wrapper img {
+    width: 24px;
+    height: 24px;
+}
+
+.feature__img {
+    width: 24px;
+    height: 24px;
 }
 
 .feature__text {
@@ -643,10 +656,10 @@ VALUES ↓
     align-items: flex-start;
     display: flex;
     flex-direction: column;
+    margin-top: 32px;
 }
 
 .value:nth-of-type(1) {
-    margin-top: 32px;
     margin-right: 32px;
 }
 
@@ -659,6 +672,10 @@ VALUES ↓
     background-color: #9ae6b4;
 }
 
+.value:nth-child(2) .value__img--wrapper {
+    background-color: #feb2b2;
+}
+
 .value__img--wrapper {
     border-radius: 50%;
     display: flex;
@@ -666,6 +683,11 @@ VALUES ↓
     align-items: center;
     width: 36px;
     height: 36px;
+}
+
+.value__img {
+    width: 20px;
+    height: 20px;
 }
 
 .value__name {
@@ -761,6 +783,7 @@ PRICING ↓
     max-width: 24rem;
     flex-direction: column;
     border-radius: 0.5rem;
+    border: 1px solid #e5e7eb;
     background-color: rgb(255 255 255);
     padding-left: 2rem;
     padding-right: 2rem;
@@ -869,7 +892,18 @@ PRICING ↓
 .plan:nth-child(1) .plan__stripe,
 .plan:nth-child(1) .plan__button {
     color: #f7fafc;
-    background: linear-gradient(115deg, rgb(56, 178, 172) 0% rgb(129, 230, 217) 100%);
+    background: linear-gradient(115deg, rgb(56, 178, 172) 0%, rgb(129, 230, 217) 100%);
+}
+
+.plan:nth-child(2) {
+    background-color: linear-gradient(135deg, #4c51bf, #667eea;
+    color: white;
+}
+
+.plan:nth-child(3) .plan__stripe,
+.plan:nth-child(3) .plan__button {
+    background-color: linear-gradient(115deg, #f56565, #feb2b2);
+    color: white;
 }
 
 
@@ -883,7 +917,7 @@ TESTIMONIALS ↓
 */
 
 
-#testimonials.row {
+#testimonials .row {
     margin-left: auto;
     margin-right: auto;
     max-width: 1280px;
