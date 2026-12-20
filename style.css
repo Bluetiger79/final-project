@@ -889,20 +889,20 @@ PRICING ↓
     letter-spacing: 0.05em;
 }
 
-.plan:nth-child(1) .plan__stripe,
+.plan:nth-child(1)  .plan__strip,
 .plan:nth-child(1) .plan__button {
     color: #f7fafc;
     background: linear-gradient(115deg, rgb(56, 178, 172) 0%, rgb(129, 230, 217) 100%);
 }
 
 .plan:nth-child(2) {
-    background-color: linear-gradient(135deg, #4c51bf, #667eea;
+    background: linear-gradient(135deg, #4c51bf, #667eea);
     color: white;
 }
 
-.plan:nth-child(3) .plan__stripe,
+.plan:nth-child(3) .plan__strip,
 .plan:nth-child(3) .plan__button {
-    background-color: linear-gradient(115deg, #f56565, #feb2b2);
+    background: linear-gradient(115deg, #f56565, #feb2b2);
     color: white;
 }
 
@@ -1005,6 +1005,12 @@ TESTIMONIALS ↓
 .testimonial__profile {
     display: flex;
     align-items: center;
+}
+
+.testimonial__img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
 }
 
 .testimonial__details {
