@@ -923,6 +923,18 @@ PRICING ↓
     color: white;
 }
 
+.plans__blob {
+    z-index: -10;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transform: translateX(-50%) translateY(50%) scale(1)
+    scaleY(1);
+    height: 256px;
+    width: 256px;
+    opacity: 0.25;
+}
+
 
 
 
@@ -1098,11 +1110,11 @@ START / CALL TO ACTION ↓
 
 .start__blob--2 {
     position: absolute;
-    bottom: 0px;
-    left: 0px;
+    top: 0px;
+    right: 0px;
     height: 20rem;
     width: 20rem;
-    transform: translate(5rem, -16rem);
+    transform: translate(80px, -256px);
     color: rgb(80 17 204);
     opacity: 0.5;
 }
@@ -1185,8 +1197,8 @@ FOOTER ↓
 
 .footer__blob--2 {
     position: absolute;
-    top: 0;
-    left: 0;
+    bottom: 0;
+    right: 0;
     width: 320px;
     height: 320px;
     transform: translateX(128px) translateY(192px);
