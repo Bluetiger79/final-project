@@ -585,12 +585,32 @@ STEPS ↓
     line-height: 1;
 }
 
+.step {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 32px;
+    flex-direction: row;
+}
+
 .step__para {
     font-size: 14px;
     color: #718096;
     margin-top: 12px;
     font-weight: 500;
     line-height: 2;
+}
+
+.steps__grid {
+    position: absolute;
+    bottom: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10rem;
+    height: 10rem;
+    opacity: 0.8;
+    z-index: -10;
+    color: rgb(100, 21, 255);
+    fill: currentColor;
 }
 
 
