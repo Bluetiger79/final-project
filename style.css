@@ -522,6 +522,11 @@ QUALITY WORK ↓
     display: flex;
 }
 
+.quality__description,
+.quality__img--wrapper{
+    width: 50%;
+}
+
 .quality__img {
     z-index: 1;
 }
