@@ -334,9 +334,9 @@ header .row {
 .header__customers--title {
     margin-top: 80px;
     color: #a0aec0;
-    font-style: 12px;
+    font-size: 12px;
     font-weight: 700;
-    letter-spacing: 0.6;
+    letter-spacing: 0.6px;
 }
 
 .header__email--btn:hover {
